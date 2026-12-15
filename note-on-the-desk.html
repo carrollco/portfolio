@@ -13,7 +13,7 @@
 <meta property="og:image:height" content="627">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-  :root { color-scheme: light; --ink:#1d2a3a; --soft:#52647a; --line:#cfdae6; --paper:#ffffff; --wash:#f3f7fb; --warn:#fff4d6; --warnline:#d9bf76; --bad:#b3261e; --good:#1b6e3c; --link:#155d9b; }
+  :root { color-scheme: light; --ink:#1d2a3a; --soft:#52647a; --line:#cfdae6; --paper:#ffffff; --wash:#f6f9fa; --warn:#fff4d6; --warnline:#d9bf76; --bad:#b3261e; --good:#1b6e3c; --link:#0f6b78; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--wash); color:var(--ink); font:17px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
   main { max-width:860px; margin:0 auto; background:var(--paper); padding:36px 30px 80px; }
@@ -32,6 +32,7 @@
   .figure { overflow-x:auto; border:1px solid var(--line); border-radius:10px; margin:18px 0; background:#fff; }
   .figure svg { display:block; min-width:720px; width:100%; height:auto; }
   .caption { color:var(--soft); font-size:.9rem; margin:-8px 0 18px; }
+  @media (max-width:760px) { .figure + .caption::before { content:"Swipe the picture sideways to see all of it."; display:block; font-weight:600; color:var(--ink); } }
   table { border-collapse:collapse; width:100%; font-size:.95rem; margin:14px 0; }
   th, td { border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top; }
   th { background:var(--wash); }
